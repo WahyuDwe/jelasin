@@ -10,6 +10,7 @@ navigation3 = "1.2.2"
 hiltAndroidx = "1.4.0"
 serialization = "1.13.0"
 room = "3.0.3"
+sqlite = "2.7.1"
 kotest = "6.3.0"
 turbine = "1.2.1"
 coroutines = "1.11.0"
@@ -42,6 +43,7 @@ kotlin-metadata-jvm = { group = "org.jetbrains.kotlin", name = "kotlin-metadata-
 
 androidx-room-runtime = { group = "androidx.room3", name = "room3-runtime", version.ref = "room" }
 androidx-room-compiler = { group = "androidx.room3", name = "room3-compiler", version.ref = "room" }
+androidx-sqlite-bundled-jvm = { group = "androidx.sqlite", name = "sqlite-bundled-jvm", version.ref = "sqlite" }
 
 kotest-assertions-core = { group = "io.kotest", name = "kotest-assertions-core", version.ref = "kotest" }
 kotest-runner-junit5 = { group = "io.kotest", name = "kotest-runner-junit5", version.ref = "kotest" }
