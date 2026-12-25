@@ -1,0 +1,10 @@
+<resources>
+    <string name="home_due_count">%1$d kartu perlu diulang</string>
+    <string name="home_nothing_due">Tidak ada kartu yang perlu diulang</string>
+    <string name="home_start_practice">Mulai latihan</string>
+    <string name="home_topics">Topik</string>
+    <string name="home_no_topics">Belum ada kartu. Tambah kartu pertamamu.</string>
+    <string name="home_topic_card_count">%1$d kartu</string>
+    <string name="home_topic_due_count">%1$d perlu diulang</string>
+    <string name="home_add_card">Tambah kartu</string>
+</resources>
