@@ -16,7 +16,6 @@ dependencies {
   implementation(libs.androidx.room.runtime)
   ksp(libs.androidx.room.compiler)
 
-  androidTestImplementation(libs.androidx.test.junit)
-  androidTestImplementation(libs.kotlinx.coroutines.test)
-  androidTestImplementation(libs.turbine)
+  // SQLite for the laptop, so DAO tests run without a device.
+  testImplementation(libs.androidx.sqlite.bundled.jvm)
 }
