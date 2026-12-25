@@ -1,4 +1,4 @@
-package com.dwe.database
+package com.dwe.jelasin.core.database
 
 import androidx.room3.Entity
 import androidx.room3.Index
